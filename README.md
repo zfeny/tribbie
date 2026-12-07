@@ -131,6 +131,13 @@ Because Tribbie drives headless local CLIs from mobile (e.g., `agy acp --dangero
 - Point `TRIBBIE_WORKDIR` to a dedicated workspace directory if you want clean instruction isolation.
 - Never share your bot token or commit `~/.config/tribbie/env`.
 
+## Non-Goals & Scope
+
+- **Zero external runtime dependencies**: Pure Python 3.12+ standard library only — no heavyweight bot frameworks, databases, or Web UI dashboards.
+- **Linux / macOS first (no native Windows support)**: Built for POSIX servers/workstations running local AI CLIs; on Windows, use WSL2.
+- **Personal single-owner bridge**: Designed for talking to your own local CLIs over Telegram — not a multi-tenant hosted SaaS or IDE-in-chat approval panel.
+- **Personal-first maintenance**: Shared as-is under MIT without a feature wishlist, native Windows support, or per-environment setup troubleshooting. Minimal, stdlib-only bugfix PRs are welcome.
+
 ## Development
 
 ```bash

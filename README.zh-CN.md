@@ -131,6 +131,13 @@ echo "node-2 磁盘占用已达 88%" | tribbie send --source cron/disk --silent 
 - 建议将 `TRIBBIE_WORKDIR` 指向独立工作区目录。
 - 切勿泄露 Bot Token 或将 `~/.config/tribbie/env` 提交至 Git。
 
+## 非目标与边界
+
+- **坚持零外部运行依赖**：仅使用 Python 3.12+ 标准库，不引入重型 Bot 框架、数据库或 Web UI 控制台。
+- **Linux / macOS 优先（不做原生 Windows 兼容）**：面向运行本地 AI CLI 的 POSIX 主机/工作站；Windows 环境请直接使用 WSL2。
+- **个人单主聊天桥**：专注在 Telegram 里像正常聊天一样连接自己的本地 CLI，不做多租户托管服务，也不做满屏按钮的聊天内微型 IDE。
+- **自用优先的维护边界**：按 MIT 协议原样开源，不接大而全的 Feature 许愿池，也不提供原生 Windows 适配或一对一配环境排障；欢迎符合零依赖红线的精简 Bug 修复 PR。
+
 ## 开发测试
 
 ```bash
