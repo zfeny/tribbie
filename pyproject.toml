@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "tribbie"
+name = "tribbie-brige"
 version = "0.1.0"
 description = "Ultra-thin, zero-dependency, chat-first Telegram bridge for local AI CLIs (agy, claude, codex, dsh) and Gemini API."
 readme = "README.md"

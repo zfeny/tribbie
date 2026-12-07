@@ -32,6 +32,8 @@ Most Telegram bridges try to cram a miniature IDE into your chat window—spammi
 ### 1. Install
 
 ```bash
+uv tool install tribbie-brige
+# Or directly from GitHub:
 uv tool install git+https://github.com/zfeny/tribbie.git
 # Or from a local clone:
 uv tool install --editable /path/to/tribbie

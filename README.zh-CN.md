@@ -32,6 +32,8 @@
 ### 1. 安装
 
 ```bash
+uv tool install tribbie-brige
+# 或直接从 GitHub 安装：
 uv tool install git+https://github.com/zfeny/tribbie.git
 # 或从本地源码安装：
 uv tool install --editable /path/to/tribbie
